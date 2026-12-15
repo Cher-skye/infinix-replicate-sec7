@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///home/sgt/Documents/GitHub/infinix-replicate-sec7/app/favicon.ico.mjs%20(structured%20image%20object)"],"sourcesContent":["import src from \"IMAGE\";\nexport default { src, width: 48, height: 48 }\n"],"names":["src","width","height"],"mappings":";;;;AAAA;;uCACe;IAAEA,KAAAA,mIAAG;IAAEC,OAAO;IAAIC,QAAQ;AAAG"}},
+    {"offset": {"line": 17, "column": 0}, "map": {"version":3,"sources":["file:///home/sgt/Documents/GitHub/infinix-replicate-sec7/app/page.tsx"],"sourcesContent":["\nimport Sec7 from \"@/components/Sec7\"\nexport default function Home() {\n  return (\n    <>\n      <Sec7 />\n      <div style={{ height: \"250vh\" }} />\n    </>\n  );\n}\n"],"names":["Home","Sec7","style","height"],"mappings":";;;;;;;;;;;;AAEe,SAASA;IACtB,qBACE;;0BACE,8OAACC;;;;;0BACD,8OAAC;gBAAIC,OAAO;oBAAEC,QAAQ;gBAAQ;;;;;;;;;;;;AAGpC"}}]
+}
