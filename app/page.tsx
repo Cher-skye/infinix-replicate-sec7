@@ -4,7 +4,7 @@ export default function Home() {
   return (
     <>
       <Sec7 />
-        <div style={{ height: "200vh" }} />
+      <div style={{ height: "250vh" }} />
     </>
   );
 }

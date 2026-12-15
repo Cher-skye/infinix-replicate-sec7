@@ -68,6 +68,7 @@ section.section-7 {
             align-items: center;
 
             .center-container {
+                position: relative;
                 width: 100%;
                 height: 100%;
                 display: flex;
@@ -79,23 +80,129 @@ section.section-7 {
                     height: 100%;
                     object-fit: cover;
                     display: block;
+                    transform-origin: center center;
+                }
+
+                .after-container {
+                    position: absolute;
+                    inset: 0;
+                    z-index: 3;
+                    display: none;
+                    align-items: center;
+                    justify-content: center;
+                    gap: min(27.7778vh, 15.625vw);
+
+                    .left {
+                        position: relative;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                    }
+
+                    .left img {
+                        width: min(53.98vh, 30.36vw);
+                        height: auto;
+                        display: block;
+                        border-radius: min(4.6296vh, 2.6042vw);
+                        z-index: 4;
+                    }
+
+                    .frame {
+                        position: absolute;
+                        scale: 1.08;
+                        margin-top: min(0.9259vh, 0.5208vw);
+                    }
+
+                    .box {
+                        position: absolute;
+                        width: min(53.98vh, 30.36vw);
+                        height: min(70.3704vh, 39.5833vw);
+                        border-radius: 2vw;
+                        z-index: -5;
+                        background: linear-gradient(180.13deg, #f5b1ff .11%, #f9f9f9 153.02%);
+                    }
+
+                    .box1 {
+                        transform: rotate(0deg);
+                        opacity: 0.7;
+                    }
+
+                    .box2 {
+                        transform: rotate(0deg);
+                        opacity: 0.4;
+                    }
+
+                    .right {
+                        display: flex;
+                        flex-direction: column;
+                        gap: min(1.85vh, 1.04vw);
+                        max-width: min(46vh, 26vw);
+                        opacity: 0;
+
+                        img {
+                            width: min(6.86vh, 3.86vw);
+                            height: auto;
+                        }
+
+                        h1 {
+                            font-size: min(3.7036vh, 2.0833vw);
+                            background: linear-gradient(90deg, #d633ff, #9d00ff);
+                            color: transparent;
+                            width: fit-content;
+                            -webkit-background-clip: text;
+                            line-height: 1.1;
+                            font-weight: 700;
+                        }
+
+                        .break {
+                            width: 5.9792vw;
+                            height: .3125vw;
+                            background: linear-gradient(90deg, #d532ff, #f9f9f9);
+                        }
+
+                        p {
+                            font-size: min(2.2222vh, 1.25vw);
+                            color: #727272;
+                            line-height: 1.3;
+                            max-width: 30vh;
+                        }
+                    }
                 }
 
                 .textmp {
-                    position : absolute;
+                    position: absolute;
+                    z-index: 2;
                     font-weight: 700;
                     display: flex;
+                    white-space: pre-line;
+                    opacity: 0;
+                    pointer-events: none;
+                    transition: opacity 0.2s ease;
+                    gap: min(3.7037vh, 2.0833vw);
+                    margin-left: min(32.4074vh, 18.2292vw);
+                    margin-top: min(-18.5185vh, -10.4167vw);
 
-                    p {
-                        font-size: min(2.4075vh, 1.3542vw);
+                    img {
+                        width: min(29.537vh, 16.6146vw);
+                        height: auto;
                     }
 
-                    h1 {
-                        font-size: min(5.5556vh, 3.125vw);
-                        background: linear-gradient(90deg, #d633ff, #9d00ff);
-                        color: transparent;
-                        width: fit-content;
-                        -webkit-background-clip: text;
+                    .text-in {
+                        align-self: flex-end;
+                        transform: translateY(min(8.6111vh, 4.8438vw));
+
+                        p {
+                            font-size: min(2.4075vh, 1.3542vw);
+                        }
+
+                        h1 {
+                            font-size: min(5.5556vh, 3.125vw);
+                            background: linear-gradient(90deg, #d633ff, #9d00ff);
+                            color: transparent;
+                            width: fit-content;
+                            -webkit-background-clip: text;
+                            line-height: 1.1;
+                        }
                     }
                 }
             }
